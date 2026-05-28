@@ -13,7 +13,7 @@ cd my-first-project
 
 Next, we'll add some required dependencies:
 ```bash
-cargo add rig-core@0.25.0 tokio -F tokio/macros,rt-multi-thread
+cargo add rig-core@0.25.0 tokio -F tokio/macros,tokio/rt-multi-thread
 ```
 
 Now we're ready to write some code!
